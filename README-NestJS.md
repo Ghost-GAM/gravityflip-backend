@@ -46,6 +46,8 @@ La API arranca en `http://localhost:3000`.
 
 ### `GET /api/resultado/tabla` — Top 10
 
+URL completa: `http://localhost:3000/api/resultado/tabla`
+
 Devuelve los 10 mejores puntajes ordenados de mayor a menor.
 
 Respuesta de ejemplo:
@@ -63,6 +65,8 @@ Respuesta de ejemplo:
 ```
 
 ### `GET /api/resultado/estadisticas` — Estadísticas globales
+
+URL completa: `http://localhost:3000/api/resultado/estadisticas`
 
 Devuelve estadísticas resumidas de todos los jugadores.
 

@@ -61,6 +61,8 @@ El servidor automáticamente:
 
 ### `POST /api/auth/login` — Login / Registro
 
+URL completa: `http://localhost:5044/api/auth/login`
+
 Body:
 ```json
 {
@@ -80,6 +82,8 @@ Respuesta:
 
 ### `POST /api/resultado/guardar` — Guardar puntaje (requiere JWT)
 
+URL completa: `http://localhost:5044/api/resultado/guardar`
+
 Headers:
 ```
 Authorization: Bearer <token>
@@ -96,6 +100,8 @@ Body:
 ```
 
 ### `GET /api/resultado/tabla` — Top 10 (público)
+
+URL completa: `http://localhost:5044/api/resultado/tabla`
 
 Sin autenticación. Lee directamente de PostgreSQL (réplica).
 
